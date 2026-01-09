@@ -1,69 +1,1401 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no"><meta name="apple-mobile-web-app-capable" content="yes"><title>Discover Your Season</title><script src="https://cdn.tailwindcss.com"></script><style>*{-webkit-tap-highlight-color:transparent}body{font-family:system-ui,sans-serif;background:linear-gradient(135deg,#1e293b,#0f172a,#1e293b);min-height:100vh}.fade{animation:fade .4s}@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1}}.glow{animation:glow 2s infinite}@keyframes glow{0%,100%{box-shadow:0 0 20px rgba(251,191,36,.3)}50%{box-shadow:0 0 40px rgba(251,191,36,.5)}}.scrip{border-left:4px solid #f59e0b;background:linear-gradient(90deg,rgba(255,255,255,.05),transparent)}@media print{@page{size:letter;margin:0.5in}body{background:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.no-print{display:none!important}#a{display:none!important}#printArea{display:block!important;padding:0!important}}</style></head><body class="p-4"><div id="a" class="min-h-screen flex items-center justify-center"></div><div id="printArea" style="display:none"></div><script>
-const C={moses:{n:"Moses",t:"The Reluctant Leader",i:"🔥",c:"from-amber-600 to-orange-700",d:"You're called to something bigger than yourself, though you feel inadequate. God is preparing you for leadership.",w:["You feel unqualified for what God asks","You've been in 'wilderness' seasons","You make excuses about limitations","You care about justice","You intercede for others"],s:[{r:"Exodus 3:11",t:"Moses said, 'Who am I that I should go to Pharaoh?'"},{r:"Exodus 4:11-12",t:"The LORD said, 'Who gave humans mouths? Now go; I will help you.'"},{r:"Numbers 12:3",t:"Moses was very humble, more than anyone on earth."},{r:"Hebrews 11:24-27",t:"By faith Moses refused to be called son of Pharaoh's daughter."}],b:{t:"7-Day Study Challenge",dy:[{d:"Day 1",t:"The Hidden Years",p:"Exodus 2:1-15",q:"How is God using your hidden season?"},{d:"Day 2",t:"The Burning Bush",p:"Exodus 3:1-12",q:"Where is God calling you?"},{d:"Day 3",t:"Excuses vs. Obedience",p:"Exodus 4:1-17",q:"What excuses are you making?"},{d:"Day 4",t:"Confronting Fear",p:"Exodus 5:1-9; 6:1-8",q:"What are you afraid to confront?"},{d:"Day 5",t:"The Intercessor",p:"Exodus 32:1-14",q:"Who needs your prayers today?"},{d:"Day 6",t:"God's Presence",p:"Exodus 33:12-23",q:"How do you seek God's presence?"},{d:"Day 7",t:"Finishing Faithful",p:"Deuteronomy 34:1-12",q:"What legacy are you building?"}],m:"Exodus 4:12 — 'Now go; I will help you speak and teach you what to say.'",k:"God doesn't call the equipped—He equips the called."}},
-david:{n:"David",t:"The Worshiper's Heart",i:"🎵",c:"from-purple-600 to-indigo-700",d:"Intimacy with God matters more than success. Your heart quickly returns to worship despite failures.",w:["Your first response is worship","You've failed but won't let it define you","You're emotionally honest with God","You value intimacy over recognition","Repentance matters more than perfection"],s:[{r:"Psalm 51:10",t:"Create in me a pure heart, O God."},{r:"1 Samuel 13:14",t:"The LORD sought a man after his own heart."},{r:"Psalm 27:4",t:"One thing I ask: to dwell in the house of the LORD."},{r:"Acts 13:22",t:"I found David, a man after my own heart."}],b:{t:"7-Day Study Challenge",dy:[{d:"Day 1",t:"Chosen in Obscurity",p:"1 Samuel 16:1-13",q:"How has God seen you when others didn't?"},{d:"Day 2",t:"Facing Your Giant",p:"1 Samuel 17:32-50",q:"What giant are you facing today?"},{d:"Day 3",t:"Friendship & Loyalty",p:"1 Samuel 18:1-4; 20:1-17",q:"Who is your Jonathan?"},{d:"Day 4",t:"When You Fall",p:"2 Samuel 11:1-17; 12:1-13",q:"Is there hidden sin to confess?"},{d:"Day 5",t:"True Repentance",p:"Psalm 51:1-19",q:"What does genuine repentance look like?"},{d:"Day 6",t:"Undignified Worship",p:"2 Samuel 6:12-22",q:"What holds back your worship?"},{d:"Day 7",t:"A Heart That Returns",p:"Psalm 23:1-6",q:"How quickly do you return to God?"}],m:"Psalm 51:10 — 'Create in me a pure heart, O God, and renew a steadfast spirit within me.'",k:"God measures your heart by how quickly you return."}},
-abraham:{n:"Abraham",t:"The Faith Walker",i:"⭐",c:"from-sky-600 to-blue-700",d:"You're asked to trust God without seeing the full picture. Step out—no roadmap, just faith.",w:["You're in transition or uncertainty","God asks you to leave comfort","You hold unfulfilled promises","You struggle between faith and control","God's timing differs from yours"],s:[{r:"Hebrews 11:8",t:"By faith Abraham went, not knowing where."},{r:"Genesis 15:6",t:"Abram believed the LORD; it was credited as righteousness."},{r:"Romans 4:20-21",t:"He did not waver but was strengthened in faith."},{r:"Hebrews 11:17-19",t:"By faith Abraham offered Isaac."}],b:{t:"7-Day Study Challenge",dy:[{d:"Day 1",t:"The Call to Go",p:"Genesis 12:1-9",q:"What is God asking you to leave?"},{d:"Day 2",t:"Faith Despite Fear",p:"Genesis 12:10-20; 20:1-18",q:"When has fear compromised your faith?"},{d:"Day 3",t:"Waiting on Promise",p:"Genesis 15:1-6",q:"What promises are you waiting on?"},{d:"Day 4",t:"Helping God Out",p:"Genesis 16:1-16",q:"When have you tried to force God's hand?"},{d:"Day 5",t:"New Identity",p:"Genesis 17:1-8, 15-22",q:"How has God changed your identity?"},{d:"Day 6",t:"The Ultimate Test",p:"Genesis 22:1-14",q:"What is your 'Isaac'?"},{d:"Day 7",t:"Legacy of Faith",p:"Hebrews 11:8-19",q:"What faith legacy will you leave?"}],m:"Hebrews 11:8 — 'By faith Abraham obeyed and went, even though he did not know where he was going.'",k:"Faith is knowing Who leads, not where you're going."}},
-esther:{n:"Esther",t:"The Strategic Intercessor",i:"👑",c:"from-rose-500 to-pink-700",d:"You've been positioned for such a time as this. Use your influence courageously.",w:["You sense divine positioning","You wrestle with speaking up","You advocate for others unseen","You have unique influence","Courage means risking comfort"],s:[{r:"Esther 4:14",t:"Who knows if you came for such a time as this?"},{r:"Esther 4:16",t:"If I perish, I perish."},{r:"Esther 7:3-4",t:"Grant me my life—spare my people."},{r:"Proverbs 31:8-9",t:"Speak up for those who cannot speak."}],b:{t:"7-Day Study Challenge",dy:[{d:"Day 1",t:"Positioned by God",p:"Esther 2:1-18",q:"How has God positioned you?"},{d:"Day 2",t:"Hidden Identity",p:"Esther 2:19-23; 3:1-6",q:"When must identity be revealed?"},{d:"Day 3",t:"The Crisis Moment",p:"Esther 3:7-15; 4:1-8",q:"What crisis needs your voice?"},{d:"Day 4",t:"For Such a Time",p:"Esther 4:9-17",q:"What were you made for?"},{d:"Day 5",t:"Strategic Wisdom",p:"Esther 5:1-14",q:"How do you approach difficult people?"},{d:"Day 6",t:"Speaking Truth",p:"Esther 7:1-10",q:"What truth must you speak?"},{d:"Day 7",t:"Lasting Impact",p:"Esther 8:1-17",q:"How will your courage impact others?"}],m:"Esther 4:14 — 'Who knows but that you have come to your royal position for such a time as this?'",k:"You are not where you are by accident."}},
-joseph:{n:"Joseph",t:"The Faithful Sufferer",i:"🌾",c:"from-emerald-600 to-teal-700",d:"Private pain and unseen faithfulness. God builds character in hidden places for future influence.",w:["You've experienced betrayal","You do right but face setbacks","You maintain unseen integrity","Your dreams seem impossible","You're learning God's timing"],s:[{r:"Genesis 50:20",t:"You meant harm; God meant it for good."},{r:"Genesis 39:2-3",t:"The LORD was with Joseph; he prospered."},{r:"Genesis 39:21-23",t:"In prison, the LORD was with him."},{r:"Psalm 105:17-19",t:"Till God's word proved him true."}],b:{t:"7-Day Study Challenge",dy:[{d:"Day 1",t:"Dreams from God",p:"Genesis 37:1-11",q:"What dreams has God given you?"},{d:"Day 2",t:"Betrayed by Family",p:"Genesis 37:12-36",q:"How do you handle betrayal?"},{d:"Day 3",t:"Integrity in Temptation",p:"Genesis 39:1-18",q:"Where is integrity being tested?"},{d:"Day 4",t:"Faithful in Prison",p:"Genesis 39:19-23; 40:1-23",q:"Can you serve faithfully when forgotten?"},{d:"Day 5",t:"God's Perfect Timing",p:"Genesis 41:1-40",q:"Are you trusting God's timing?"},{d:"Day 6",t:"Forgiveness & Healing",p:"Genesis 45:1-15",q:"Who do you need to forgive?"},{d:"Day 7",t:"Meant for Good",p:"Genesis 50:15-21",q:"Can you see God's hand in your pain?"}],m:"Genesis 50:20 — 'You intended to harm me, but God intended it for good.'",k:"Your pit is preparation, not destination."}},
-deborah:{n:"Deborah",t:"The Spirit-Led Authority",i:"⚡",c:"from-yellow-500 to-amber-600",d:"Stepping into leadership with confidence rooted in obedience. Lead boldly.",w:["People seek your wisdom","Your call is rooted in God's authority","You lead without seeking spotlight","You speak prophetically","You lead by going first"],s:[{r:"Judges 4:4-5",t:"Deborah, a prophet, was leading Israel."},{r:"Judges 4:14",t:"Go! The LORD has given Sisera into your hands."},{r:"Judges 5:7",t:"Until I, Deborah, arose, a mother in Israel."},{r:"Joel 2:28-29",t:"Your sons and daughters will prophesy."}],b:{t:"7-Day Study Challenge",dy:[{d:"Day 1",t:"Called to Lead",p:"Judges 4:1-5",q:"How has God called you to lead?"},{d:"Day 2",t:"Hearing from God",p:"Judges 4:6-7; 1 Samuel 3:1-10",q:"How do you hear God's voice?"},{d:"Day 3",t:"Empowering Others",p:"Judges 4:8-10",q:"Who are you empowering?"},{d:"Day 4",t:"Going First",p:"Judges 4:14-16",q:"Will you go where you call others?"},{d:"Day 5",t:"Unexpected Heroes",p:"Judges 4:17-24",q:"Who are the unexpected heroes around you?"},{d:"Day 6",t:"Songs of Victory",p:"Judges 5:1-12",q:"When did God last give you victory?"},{d:"Day 7",t:"Lasting Peace",p:"Judges 5:31",q:"What legacy of peace will you leave?"}],m:"Judges 4:14 — 'Go! This is the day the LORD has given Sisera into your hands.'",k:"Leadership is discerning God's direction and acting."}},
-peter:{n:"Peter",t:"The Restored Leader",i:"🪨",c:"from-blue-600 to-cyan-700",d:"Restoration after failure. You've stumbled but Jesus isn't done with you. This is your comeback.",w:["You fear failure disqualified you","You act impulsively","You're passionate, for better or worse","Jesus' love isn't performance-based","You're being rebuilt"],s:[{r:"John 21:15-17",t:"'Do you love me?' 'Yes, Lord.' 'Feed my lambs.'"},{r:"Luke 22:31-32",t:"I have prayed that your faith may not fail."},{r:"Matthew 16:18",t:"On this rock I will build my church."},{r:"Acts 2:14, 41",t:"Peter stood up... 3,000 were added."}],b:{t:"7-Day Study Challenge",dy:[{d:"Day 1",t:"Called from Ordinary",p:"Luke 5:1-11",q:"How did Jesus call you?"},{d:"Day 2",t:"Walking on Water",p:"Matthew 14:22-33",q:"When has fear caused you to sink?"},{d:"Day 3",t:"The Great Confession",p:"Matthew 16:13-20",q:"Who do you say Jesus is?"},{d:"Day 4",t:"Pride Before the Fall",p:"Matthew 26:31-35",q:"Where might pride be blinding you?"},{d:"Day 5",t:"The Denial",p:"Luke 22:54-62",q:"Have you experienced a breaking failure?"},{d:"Day 6",t:"Restoration",p:"John 21:15-19",q:"How is Jesus restoring you?"},{d:"Day 7",t:"Filled with Power",p:"Acts 2:1-41",q:"What could God do through you?"}],m:"Luke 22:32 — 'I have prayed for you, that your faith may not fail.'",k:"Jesus prayed for you before you fell."}},
-paul:{n:"Paul",t:"The Grace-Driven Missionary",i:"✉️",c:"from-red-600 to-rose-700",d:"Radical transformation and mission. Your past doesn't define you—grace does. Endurance is your theme.",w:["You had a dramatic God-encounter","Your past was transformed by grace","You're compelled to share","Suffering is part of calling","You're driven by mission"],s:[{r:"1 Corinthians 15:10",t:"By grace I am what I am."},{r:"Philippians 3:7-8",t:"I consider everything loss for Christ."},{r:"2 Corinthians 12:9",t:"My power is made perfect in weakness."},{r:"Acts 20:24",t:"My only aim is to finish the race."}],b:{t:"7-Day Study Challenge",dy:[{d:"Day 1",t:"Before Grace",p:"Acts 7:54-8:3; Galatians 1:13-14",q:"What was your life before Christ?"},{d:"Day 2",t:"The Encounter",p:"Acts 9:1-19",q:"How did Jesus interrupt your life?"},{d:"Day 3",t:"New Purpose",p:"Acts 9:20-31; Galatians 1:15-24",q:"How has your purpose changed?"},{d:"Day 4",t:"Suffering for the Gospel",p:"2 Corinthians 11:23-33",q:"What have you suffered for faith?"},{d:"Day 5",t:"Power in Weakness",p:"2 Corinthians 12:1-10",q:"How has weakness shown God's power?"},{d:"Day 6",t:"Pressing On",p:"Philippians 3:7-14",q:"What keeps you going?"},{d:"Day 7",t:"Finishing Well",p:"2 Timothy 4:6-8",q:"How will you finish the race?"}],m:"1 Corinthians 15:10 — 'By the grace of God I am what I am.'",k:"Grace disqualifies nothing from your past."}},
-maryMagdalene:{n:"Mary Magdalene",t:"The Devoted Witness",i:"🌅",c:"from-fuchsia-600 to-purple-700",d:"Deep gratitude and unwavering devotion. Freedom made you fiercely faithful.",w:["You experienced significant deliverance","Devotion comes from gratitude","You stay when others flee","You're drawn to Jesus always","You testify what you've seen"],s:[{r:"John 20:18",t:"'I have seen the Lord!'"},{r:"Luke 8:2-3",t:"Mary, from whom seven demons came out."},{r:"John 20:11-16",t:"Jesus said, 'Mary.' She cried, 'Rabboni!'"},{r:"Mark 15:40-41",t:"Women watching from a distance."}],b:{t:"7-Day Study Challenge",dy:[{d:"Day 1",t:"Set Free",p:"Luke 8:1-3; Mark 5:1-20",q:"What has Jesus freed you from?"},{d:"Day 2",t:"Following Close",p:"Luke 8:1-3; Matthew 27:55-56",q:"How closely do you follow Jesus?"},{d:"Day 3",t:"At the Cross",p:"John 19:25-27; Mark 15:40-41",q:"Have you stayed when others left?"},{d:"Day 4",t:"In the Darkness",p:"Mark 15:42-47; 16:1",q:"How do you worship in dark times?"},{d:"Day 5",t:"First at the Tomb",p:"John 20:1-10",q:"How eager are you for Jesus?"},{d:"Day 6",t:"He Knows Your Name",p:"John 20:11-16",q:"How does Jesus speak to you personally?"},{d:"Day 7",t:"Go and Tell",p:"John 20:17-18",q:"Who needs to hear your testimony?"}],m:"John 20:18 — 'I have seen the Lord!'",k:"Gratitude determines devotion depth."}},
-timothy:{n:"Timothy",t:"The Willing Learner",i:"📖",c:"from-lime-600 to-green-700",d:"Growth through mentorship. You may feel young or insecure—but God uses the willing.",w:["You're being mentored","You feel too young or inexperienced","You're hungry to grow","You lead while still learning","Formation happens in relationship"],s:[{r:"1 Timothy 4:12",t:"Don't let anyone look down on you because you're young."},{r:"2 Timothy 1:5-7",t:"The Spirit does not make us timid."},{r:"2 Timothy 2:1-2",t:"Be strong in grace that is in Christ."},{r:"Philippians 2:19-22",t:"No one else shows such genuine concern."}],b:{t:"7-Day Study Challenge",dy:[{d:"Day 1",t:"Faith Heritage",p:"2 Timothy 1:3-7; 3:14-15",q:"Who passed faith to you?"},{d:"Day 2",t:"Chosen for More",p:"Acts 16:1-5",q:"How is God calling you forward?"},{d:"Day 3",t:"Don't Despise Youth",p:"1 Timothy 4:11-16",q:"What insecurities hold you back?"},{d:"Day 4",t:"Fan the Flame",p:"2 Timothy 1:6-14",q:"What gift needs to be stirred up?"},{d:"Day 5",t:"Approved Worker",p:"2 Timothy 2:14-26",q:"How are you growing in the Word?"},{d:"Day 6",t:"Endure Hardship",p:"2 Timothy 2:1-13",q:"What hardship is forming you?"},{d:"Day 7",t:"Multiply",p:"2 Timothy 2:2; 4:1-5",q:"Who are you investing in?"}],m:"1 Timothy 4:12 — 'Don't let anyone look down on you because you are young.'",k:"Inexperience lets God show His strength."}},
-ruth:{n:"Ruth",t:"The Steadfast Loyal",i:"🌿",c:"from-orange-500 to-red-600",d:"Quiet faithfulness in ordinary circumstances. Steady commitment that honors God.",w:["You're committed even when costly","Faithfulness is unglamorous","You chose loyalty over convenience","You serve without recognition","God sees everyday faithfulness"],s:[{r:"Ruth 1:16-17",t:"Where you go I will go. Your God, my God."},{r:"Ruth 2:11-12",t:"May the LORD repay what you've done."},{r:"Ruth 3:10-11",t:"All know you're a woman of noble character."},{r:"Proverbs 31:10",t:"A noble wife is worth more than rubies."}],b:{t:"7-Day Study Challenge",dy:[{d:"Day 1",t:"Loss & Decision",p:"Ruth 1:1-14",q:"How do you respond to loss?"},{d:"Day 2",t:"Radical Loyalty",p:"Ruth 1:15-22",q:"Who has God called you to be loyal to?"},{d:"Day 3",t:"Humble Work",p:"Ruth 2:1-13",q:"How do you serve in 'the fields'?"},{d:"Day 4",t:"Noticed by God",p:"Ruth 2:14-23",q:"Do you trust God sees your faithfulness?"},{d:"Day 5",t:"Bold Faith",p:"Ruth 3:1-13",q:"What bold step of faith is needed?"},{d:"Day 6",t:"Redemption",p:"Ruth 4:1-12",q:"How has God redeemed your story?"},{d:"Day 7",t:"Legacy",p:"Ruth 4:13-22; Matthew 1:5",q:"What legacy is your faithfulness building?"}],m:"Ruth 1:16 — 'Where you go I will go, and where you stay I will stay.'",k:"Faithfulness in ordinary is never wasted."}},
-priscilla:{n:"Priscilla",t:"The Quiet Multiplier",i:"🤝",c:"from-violet-600 to-purple-700",d:"Investing in others. Your calling isn't spotlight—it's forming future leaders.",w:["You find fulfillment developing others","You prefer people over platform","You partner well","You teach truth clearly","You invest in those who'll go further"],s:[{r:"Acts 18:26",t:"They explained the way of God more adequately."},{r:"Romans 16:3-5",t:"My co-workers who risked their lives for me."},{r:"1 Corinthians 16:19",t:"The church that meets at their house."},{r:"2 Timothy 4:19",t:"Greet Priscilla and Aquila."}],b:{t:"7-Day Study Challenge",dy:[{d:"Day 1",t:"Partnership",p:"Acts 18:1-4",q:"Who do you partner with in faith?"},{d:"Day 2",t:"Working Together",p:"Acts 18:18-21; Romans 16:3-4",q:"How do you serve alongside others?"},{d:"Day 3",t:"Teaching Gently",p:"Acts 18:24-26",q:"Who needs patient teaching from you?"},{d:"Day 4",t:"Home as Ministry",p:"Romans 16:3-5; 1 Cor 16:19",q:"How can your home serve others?"},{d:"Day 5",t:"Risk for the Gospel",p:"Romans 16:3-4",q:"What have you risked for faith?"},{d:"Day 6",t:"Multiplying Leaders",p:"2 Timothy 2:2",q:"Who are you developing?"},{d:"Day 7",t:"Lasting Fruit",p:"John 15:16; 3 John 1:4",q:"What fruit will remain?"}],m:"Acts 18:26 — 'They explained to him the way of God more adequately.'",k:"Your legacy is the people you develop."}}};
-const Q=[{q:"When facing a major decision?",a:[{t:"I feel inadequate",w:{moses:3,timothy:2,peter:1}},{t:"I pray and worship",w:{david:3,maryMagdalene:2}},{t:"I step out in faith",w:{abraham:3,ruth:1}},{t:"I consider others",w:{esther:3,priscilla:2,joseph:1}},{t:"I push forward boldly",w:{peter:3,paul:2,deborah:1}}]},{q:"Your current season?",a:[{t:"Waiting, wondering",w:{joseph:3,moses:2}},{t:"Recovering from failure",w:{peter:3,david:2}},{t:"Learning, growing",w:{timothy:3,ruth:2}},{t:"Stepping up to lead",w:{deborah:3,esther:2}},{t:"Serving, pouring out",w:{paul:3,priscilla:2,maryMagdalene:1}}]},{q:"When you make a mistake?",a:[{t:"Honest with God immediately",w:{david:3,peter:2}},{t:"Hide and process alone",w:{moses:2,joseph:2,timothy:1}},{t:"Use it as fuel",w:{paul:3,peter:1}},{t:"Lean on mentors",w:{timothy:3,priscilla:1}},{t:"Stay committed anyway",w:{ruth:3,maryMagdalene:2}}]},{q:"What motivates your faith?",a:[{t:"Gratitude for what God's done",w:{maryMagdalene:3,paul:2,david:1}},{t:"Positioned for something big",w:{esther:3,joseph:2}},{t:"Loyalty and love",w:{ruth:3,maryMagdalene:2}},{t:"Helping others grow",w:{priscilla:3,deborah:2}},{t:"Believing unfulfilled promises",w:{abraham:3,moses:2}}]},{q:"How do you feel about leadership?",a:[{t:"Rather not, but will if called",w:{moses:3,timothy:2}},{t:"Lead through worship",w:{david:3,maryMagdalene:1}},{t:"Naturally step up",w:{deborah:3,peter:2}},{t:"Lead behind scenes",w:{priscilla:3,joseph:2,esther:1}},{t:"Driven by experience",w:{paul:3,peter:2}}]},{q:"When others give up?",a:[{t:"Stay faithful anyway",w:{maryMagdalene:3,ruth:3,joseph:2}},{t:"Rally people",w:{deborah:3,paul:2}},{t:"Intercede and pray",w:{moses:3,esther:2}},{t:"Encourage one-on-one",w:{priscilla:3,timothy:2}},{t:"Sometimes want to quit too",w:{peter:3,timothy:2,moses:1}}]},{q:"What challenge resonates?",a:[{t:"Feeling unqualified",w:{moses:3,peter:2,timothy:2}},{t:"Trusting without seeing",w:{abraham:3,joseph:2}},{t:"Needing courage to speak",w:{esther:3,deborah:2}},{t:"Faithful in boring stuff",w:{ruth:3,maryMagdalene:2}},{t:"Running on empty",w:{paul:3,priscilla:2}}]},{q:"How do you experience God?",a:[{t:"Worship and creativity",w:{david:3,maryMagdalene:2}},{t:"Solitude and waiting",w:{moses:3,joseph:2,abraham:1}},{t:"Studying and teaching",w:{priscilla:3,paul:2,timothy:1}},{t:"Bold action",w:{deborah:3,esther:2,peter:1}},{t:"Everyday faithfulness",w:{ruth:3,maryMagdalene:2}}]},{q:"Your life theme right now?",a:[{t:"Preparation",w:{moses:3,joseph:3,timothy:2}},{t:"Restoration",w:{peter:3,david:2}},{t:"Breakthrough",w:{deborah:3,esther:3}},{t:"Endurance",w:{paul:3,ruth:2,maryMagdalene:1}},{t:"Investment in others",w:{priscilla:3,timothy:2}}]},{q:"What do you want said about you?",a:[{t:"Never gave up",w:{ruth:3,maryMagdalene:3,joseph:2}},{t:"Led with courage",w:{esther:3,deborah:2,moses:1}},{t:"Real but always returned to God",w:{david:3,peter:2}},{t:"Trusted into the unknown",w:{abraham:3,moses:2}},{t:"Multiplied leaders",w:{priscilla:3,paul:2,timothy:1}}]}];
-let S={q:0,sc:{moses:0,david:0,abraham:0,esther:0,joseph:0,deborah:0,peter:0,paul:0,maryMagdalene:0,timothy:0,ruth:0,priscilla:0},sel:null,done:false,start:false,exp:null};
-const $=document.getElementById('a');
-const printArea=document.getElementById('printArea');
-function res(){S={q:0,sc:{moses:0,david:0,abraham:0,esther:0,joseph:0,deborah:0,peter:0,paul:0,maryMagdalene:0,timothy:0,ruth:0,priscilla:0},sel:null,done:false,start:false,exp:null};R()}
-function go(){S.start=true;R()}
-function sel(i){S.sel=i;R()}
-function tog(s){S.exp=S.exp===s?null:s;R()}
-function next(){if(S.sel===null)return;Object.entries(Q[S.q].a[S.sel].w).forEach(([k,v])=>{S.sc[k]+=v});if(S.q<Q.length-1){S.q++;S.sel=null}else{S.done=true}R()}
-function getR(){const m=Math.max(...Object.values(S.sc));return C[Object.entries(S.sc).find(([_,v])=>v===m)?.[0]]||C.moses}
-function getT(){return Object.entries(S.sc).sort(([,a],[,b])=>b-a).slice(0,3).map(([k])=>C[k])}
-function getPrintHTML(r){
-return `<div style="font-family:Georgia,serif;max-width:7.5in;margin:0 auto;padding:0.25in;color:#000;">
-<div style="text-align:center;border-bottom:3px solid #000;padding-bottom:12px;margin-bottom:16px;">
-<div style="font-size:48px;margin-bottom:8px;">${r.i}</div>
-<h1 style="font-size:28px;font-weight:bold;margin:0;">${r.n}</h1>
-<p style="font-size:16px;font-style:italic;margin:4px 0 0 0;">${r.t}</p>
-</div>
-<div style="background:#f5f5f5;padding:12px;border-radius:8px;margin-bottom:16px;">
-<p style="font-size:14px;margin:0;line-height:1.4;"><strong>Your Season:</strong> ${r.d}</p>
-</div>
-<h2 style="font-size:20px;font-weight:bold;margin:0 0 12px 0;text-align:center;background:#000;color:#fff;padding:8px;">📖 7-DAY STUDY CHALLENGE</h2>
-<table style="width:100%;border-collapse:collapse;font-size:13px;">
-<tr style="background:#333;color:#fff;"><th style="padding:8px;text-align:left;width:15%;">DAY</th><th style="padding:8px;text-align:left;width:25%;">TOPIC</th><th style="padding:8px;text-align:left;width:25%;">READ</th><th style="padding:8px;text-align:left;width:35%;">REFLECT</th></tr>
-${r.b.dy.map((d,i)=>`<tr style="background:${i%2===0?'#fff':'#f0f0f0'};"><td style="padding:8px;font-weight:bold;">${d.d}</td><td style="padding:8px;">${d.t}</td><td style="padding:8px;font-weight:bold;">${d.p}</td><td style="padding:8px;font-style:italic;">${d.q}</td></tr>`).join('')}
-</table>
-<div style="margin-top:16px;padding:12px;border:2px solid #000;border-radius:8px;">
-<p style="margin:0 0 4px 0;font-weight:bold;font-size:13px;">📝 MEMORY VERSE:</p>
-<p style="margin:0;font-size:14px;font-style:italic;">${r.b.m}</p>
-</div>
-<div style="margin-top:12px;background:#000;color:#fff;padding:12px;border-radius:8px;">
-<p style="margin:0;font-size:14px;font-weight:bold;">💡 KEY TRUTH: ${r.b.k}</p>
-</div>
-<div style="margin-top:16px;padding:12px;background:#f5f5f5;border-radius:8px;">
-<p style="margin:0 0 8px 0;font-weight:bold;font-size:13px;">🔗 FREE BIBLE TOOLS:</p>
-<p style="margin:0;font-size:12px;line-height:1.6;">
-<strong>BibleGateway.com</strong> — Multiple translations & audio<br>
-<strong>BlueLetter Bible.org</strong> — Greek/Hebrew study tools<br>
-<strong>YouVersion.com</strong> — Bible app & reading plans<br>
-<strong>BibleHub.com</strong> — Commentaries & cross-references
-</p>
-</div>
-<div style="margin-top:16px;text-align:center;border-top:2px solid #000;padding-top:12px;">
-<p style="margin:0;font-size:12px;"><strong>Take the quiz:</strong> DiscoverYourSeason.com</p>
-</div>
-</div>`}
-function printStudy(){const r=getR();printArea.innerHTML=getPrintHTML(r);window.print()}
-function shareApp(){if(navigator.share){navigator.share({title:'Discover Your Season Quiz',text:'Find out which biblical character reflects your faith journey!',url:window.location.href})}else{navigator.clipboard.writeText(window.location.href);alert('Link copied! Share it with others.')}}
-function shareStudy(){const r=getR();const text=`My 7-Day Study Challenge: ${r.n} - ${r.t}\n\n${r.b.dy.map(d=>`${d.d}: ${d.t}\nRead: ${d.p}\nReflect: ${d.q}`).join('\n\n')}\n\nMemory Verse: ${r.b.m}\n\nKey Truth: ${r.b.k}\n\nFree Bible Tools:\n• BibleGateway.com\n• BlueLetter Bible.org\n• YouVersion.com\n• BibleHub.com\n\nTake the quiz: ${window.location.href}`;if(navigator.share){navigator.share({title:`${r.n} - 7-Day Study Challenge`,text:text})}else{navigator.clipboard.writeText(text);alert('Study guide copied! Paste it in a text, email, or notes app.')}}
-function R(){if(!S.start){$.innerHTML=`<div class="max-w-md w-full fade"><div class="bg-white/10 backdrop-blur rounded-3xl p-8 border border-white/20 text-center"><div class="text-6xl mb-6">📜</div><h1 class="text-3xl font-bold text-white mb-3">Discover Your Season</h1><p class="text-slate-300 mb-6">Which Biblical character reflects your faith journey?</p><p class="text-slate-400 text-sm mb-8">10 questions • 12 characters • 7-day study challenge</p><button onclick="go()" class="w-full bg-gradient-to-r from-amber-500 to-orange-600 text-white font-semibold py-4 rounded-2xl text-lg glow">Begin Your Journey</button></div></div>`}else if(S.done){const r=getR();const t=getT();$.innerHTML=`<div class="max-w-lg w-full fade pb-8"><div class="bg-white/10 backdrop-blur rounded-3xl p-6 border border-white/20 mb-4 text-center"><div class="w-32 h-32 mx-auto rounded-full bg-gradient-to-br ${r.c} flex items-center justify-center text-6xl mb-4 border-4 border-white/20">${r.i}</div><p class="text-amber-400 text-sm uppercase">Your Season Reflects</p><h2 class="text-3xl font-bold text-white">${r.n}</h2><p class="bg-gradient-to-r ${r.c} bg-clip-text text-transparent font-medium">${r.t}</p><p class="text-slate-300 mt-4 text-sm">${r.d}</p><div class="mt-4 flex justify-center gap-2 flex-wrap">${t.slice(1).map(c=>`<span class="bg-white/10 px-3 py-1 rounded-full text-slate-300 text-xs">${c.i} ${c.n}</span>`).join('')}</div></div>
-<div class="grid grid-cols-2 gap-3 mb-4 no-print"><button onclick="shareApp()" class="bg-white/10 backdrop-blur rounded-2xl p-4 border border-white/20 text-center"><span class="text-2xl block mb-1">🔗</span><span class="text-white text-sm font-medium">Share Quiz</span></button><button onclick="shareStudy()" class="bg-white/10 backdrop-blur rounded-2xl p-4 border border-white/20 text-center"><span class="text-2xl block mb-1">📤</span><span class="text-white text-sm font-medium">Share Study</span></button><button onclick="printStudy()" class="bg-white/10 backdrop-blur rounded-2xl p-4 border border-white/20 text-center"><span class="text-2xl block mb-1">🖨️</span><span class="text-white text-sm font-medium">Print Guide</span></button><button onclick="printStudy()" class="bg-white/10 backdrop-blur rounded-2xl p-4 border border-white/20 text-center"><span class="text-2xl block mb-1">📄</span><span class="text-white text-sm font-medium">Save as PDF</span></button></div>
-<div class="bg-white/10 backdrop-blur rounded-2xl p-4 border border-white/20 mb-3 no-print"><button onclick="tog('why')" class="w-full flex justify-between items-center text-white font-semibold"><span>🎯 Why You Match</span><span>${S.exp==='why'?'−':'+'}</span></button>${S.exp==='why'?`<ul class="mt-4 space-y-2 text-slate-300 text-sm">${r.w.map(x=>`<li>✓ ${x}</li>`).join('')}</ul>`:''}</div>
-<div class="bg-white/10 backdrop-blur rounded-2xl p-4 border border-white/20 mb-3 no-print"><button onclick="tog('scrip')" class="w-full flex justify-between items-center text-white font-semibold"><span>📖 Key Scriptures</span><span>${S.exp==='scrip'?'−':'+'}</span></button>${S.exp==='scrip'?`<div class="mt-4 space-y-3">${r.s.map(x=>`<div class="scrip rounded-r-lg p-3"><p class="text-slate-300 italic text-sm">"${x.t}"</p><p class="text-amber-400 text-xs mt-1">— ${x.r}</p></div>`).join('')}</div>`:''}</div>
-<div class="bg-white/10 backdrop-blur rounded-2xl p-4 border border-white/20 mb-3 no-print"><button onclick="tog('study')" class="w-full flex justify-between items-center text-white font-semibold"><span>🗺️ 7-Day Study Challenge</span><span>${S.exp==='study'?'−':'+'}</span></button>${S.exp==='study'?`<div class="mt-4"><h3 class="text-white font-bold mb-4">${r.b.t}</h3>${r.b.dy.map((d,i)=>`<div class="bg-white/5 rounded-xl p-4 mb-3"><div class="flex items-center gap-2 mb-2"><span class="w-7 h-7 rounded-full bg-gradient-to-r ${r.c} flex items-center justify-center text-white text-sm font-bold">${i+1}</span><span class="text-white font-medium text-sm">${d.d}: ${d.t}</span></div><p class="text-amber-400 text-xs mb-2">📖 ${d.p}</p><p class="text-slate-300 text-xs italic bg-white/5 p-2 rounded">💭 ${d.q}</p></div>`).join('')}<div class="bg-white/10 rounded-xl p-4 mb-3 border border-amber-500/50"><p class="text-amber-400 text-xs mb-1">📝 Memory Verse</p><p class="text-white text-sm">${r.b.m}</p></div><div class="bg-gradient-to-r ${r.c} rounded-xl p-4 mb-4"><p class="text-white/80 text-xs mb-1">💡 Key Truth</p><p class="text-white text-sm font-medium">${r.b.k}</p></div><div class="bg-white/5 rounded-xl p-4"><p class="text-white font-medium text-sm mb-2">🔗 Free Bible Tools</p><p class="text-slate-300 text-xs leading-relaxed">• <a href="https://www.biblegateway.com" target="_blank" class="text-amber-400 underline">BibleGateway.com</a> — Multiple translations<br>• <a href="https://www.blueletterbible.org" target="_blank" class="text-amber-400 underline">BlueLetter Bible.org</a> — Study tools<br>• <a href="https://www.youversion.com" target="_blank" class="text-amber-400 underline">YouVersion.com</a> — Bible app<br>• <a href="https://biblehub.com" target="_blank" class="text-amber-400 underline">BibleHub.com</a> — Commentaries</p></div></div>`:''}</div>
-<button onclick="res()" class="w-full bg-white/10 text-white font-semibold py-4 rounded-2xl border border-white/20 no-print">Take Quiz Again</button></div>`}else{const p=(S.q/Q.length)*100;const q=Q[S.q];$.innerHTML=`<div class="max-w-md w-full fade"><div class="mb-4"><div class="flex justify-between text-slate-400 text-sm mb-2"><span>Question ${S.q+1}/${Q.length}</span><span>${Math.round(p)}%</span></div><div class="h-2 bg-white/10 rounded-full"><div class="h-full bg-gradient-to-r from-amber-500 to-orange-600 rounded-full transition-all" style="width:${p}%"></div></div></div><div class="bg-white/10 backdrop-blur rounded-3xl p-6 border border-white/20"><h2 class="text-xl font-semibold text-white mb-6">${q.q}</h2><div class="space-y-3 mb-6">${q.a.map((a,i)=>`<button onclick="sel(${i})" class="w-full text-left p-4 rounded-2xl border-2 transition-all ${S.sel===i?'bg-amber-500/20 border-amber-500 text-white':'bg-white/5 border-transparent text-slate-300'}"><div class="flex items-center gap-3"><div class="w-5 h-5 rounded-full border-2 flex items-center justify-center ${S.sel===i?'border-amber-500 bg-amber-500':'border-slate-500'}">${S.sel===i?'<svg class="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>':''}</div><span class="text-sm">${a.t}</span></div></button>`).join('')}</div><button onclick="next()" ${S.sel===null?'disabled':''} class="w-full font-semibold py-4 rounded-2xl transition-all ${S.sel!==null?'bg-gradient-to-r from-amber-500 to-orange-600 text-white':'bg-white/5 text-slate-500'}">${S.q===Q.length-1?'See My Result':'Next'}</button></div></div>`}}R();
-</script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>Discover Your Season</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { -webkit-tap-highlight-color: transparent; box-sizing: border-box; margin: 0; padding: 0; }
+        
+        :root {
+            --gold: #d4a574;
+            --gold-light: #e8c9a8;
+            --gold-dark: #b8956a;
+            --cream: #faf6f1;
+            --slate: #2c3e50;
+            --slate-light: #4a6074;
+            --bg-dark: #1a1a2e;
+            --bg-darker: #16162a;
+            --card-bg: rgba(255,255,255,0.06);
+            --card-border: rgba(212,165,116,0.2);
+        }
+        
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: linear-gradient(145deg, var(--bg-dark) 0%, var(--bg-darker) 50%, #0f0f1a 100%);
+            min-height: 100vh;
+            color: var(--cream);
+            line-height: 1.6;
+        }
+        
+        h1, h2, h3, .display { font-family: 'Cormorant Garamond', serif; }
+        
+        .fade { animation: fadeUp 0.5s ease-out; }
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .stagger { animation: fadeUp 0.5s ease-out backwards; }
+        .stagger:nth-child(1) { animation-delay: 0.1s; }
+        .stagger:nth-child(2) { animation-delay: 0.15s; }
+        .stagger:nth-child(3) { animation-delay: 0.2s; }
+        .stagger:nth-child(4) { animation-delay: 0.25s; }
+        
+        .glow { animation: glow 3s ease-in-out infinite; }
+        @keyframes glow {
+            0%, 100% { box-shadow: 0 0 30px rgba(212,165,116,0.2); }
+            50% { box-shadow: 0 0 50px rgba(212,165,116,0.4); }
+        }
+        
+        .shimmer {
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+            background-size: 200% 100%;
+            animation: shimmer 2s infinite;
+        }
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--card-border);
+            border-radius: 24px;
+            padding: 24px;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+            color: var(--bg-dark);
+            font-weight: 600;
+            padding: 16px 32px;
+            border-radius: 16px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Outfit', sans-serif;
+            font-size: 1rem;
+        }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(212,165,116,0.3); }
+        .btn-primary:disabled { opacity: 0.4; cursor: not-allowed; transform: none; }
+        
+        .btn-secondary {
+            background: var(--card-bg);
+            color: var(--cream);
+            font-weight: 500;
+            padding: 14px 24px;
+            border-radius: 14px;
+            border: 1px solid var(--card-border);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.9rem;
+        }
+        .btn-secondary:hover { background: rgba(255,255,255,0.1); border-color: var(--gold); }
+        
+        .scripture-block {
+            border-left: 3px solid var(--gold);
+            background: linear-gradient(90deg, rgba(212,165,116,0.1), transparent);
+            padding: 16px;
+            border-radius: 0 12px 12px 0;
+            margin: 12px 0;
+        }
+        
+        .progress-bar {
+            height: 6px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 3px;
+            overflow: hidden;
+        }
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--gold), var(--gold-light));
+            border-radius: 3px;
+            transition: width 0.4s ease;
+        }
+        
+        .option-btn {
+            width: 100%;
+            text-align: left;
+            padding: 18px 20px;
+            border-radius: 16px;
+            border: 2px solid transparent;
+            background: rgba(255,255,255,0.04);
+            color: rgba(250,246,241,0.8);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+        .option-btn:hover { background: rgba(255,255,255,0.08); border-color: rgba(212,165,116,0.3); }
+        .option-btn.selected { 
+            background: rgba(212,165,116,0.15); 
+            border-color: var(--gold); 
+            color: var(--cream);
+        }
+        
+        .radio-dot {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            border: 2px solid rgba(250,246,241,0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            transition: all 0.3s ease;
+        }
+        .option-btn.selected .radio-dot {
+            border-color: var(--gold);
+            background: var(--gold);
+        }
+        .radio-dot svg { opacity: 0; transition: opacity 0.2s; }
+        .option-btn.selected .radio-dot svg { opacity: 1; }
+        
+        .accordion {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            overflow: hidden;
+            margin-bottom: 12px;
+        }
+        .accordion-header {
+            width: 100%;
+            padding: 18px 20px;
+            background: transparent;
+            border: none;
+            color: var(--cream);
+            font-family: 'Outfit', sans-serif;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.3s;
+        }
+        .accordion-header:hover { background: rgba(255,255,255,0.03); }
+        .accordion-content { padding: 0 20px 20px; }
+        
+        .share-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .share-btn {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 16px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            color: var(--cream);
+        }
+        .share-btn:hover { background: rgba(255,255,255,0.1); border-color: var(--gold); }
+        .share-btn .icon { font-size: 1.5rem; margin-bottom: 6px; }
+        .share-btn .label { font-size: 0.85rem; font-weight: 500; }
+        
+        .day-card {
+            background: rgba(255,255,255,0.03);
+            border-radius: 16px;
+            padding: 18px;
+            margin-bottom: 12px;
+        }
+        .day-number {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.9rem;
+            flex-shrink: 0;
+        }
+        
+        .character-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            margin: 0 auto 20px;
+        }
+        
+        .toast {
+            position: fixed;
+            bottom: 100px;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--slate);
+            color: var(--cream);
+            padding: 14px 24px;
+            border-radius: 12px;
+            font-size: 0.9rem;
+            opacity: 0;
+            transition: all 0.3s ease;
+            z-index: 1000;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
+        
+        /* Print Styles */
+        @media print {
+            @page { size: letter; margin: 0.6in; }
+            body { 
+                background: white !important; 
+                color: #1a1a1a !important;
+                font-size: 11pt;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .no-print { display: none !important; }
+            #app { display: none !important; }
+            #printArea { 
+                display: block !important; 
+                padding: 0 !important;
+            }
+            .print-header {
+                text-align: center;
+                margin-bottom: 24pt;
+                padding-bottom: 16pt;
+                border-bottom: 2pt solid #d4a574;
+            }
+            .print-header h1 {
+                font-family: 'Cormorant Garamond', Georgia, serif;
+                font-size: 28pt;
+                color: #1a1a1a;
+                margin-bottom: 8pt;
+            }
+            .print-header .subtitle {
+                font-size: 14pt;
+                color: #4a6074;
+            }
+            .print-section {
+                margin-bottom: 20pt;
+                page-break-inside: avoid;
+            }
+            .print-section h2 {
+                font-family: 'Cormorant Garamond', Georgia, serif;
+                font-size: 16pt;
+                color: #b8956a;
+                margin-bottom: 10pt;
+                padding-bottom: 6pt;
+                border-bottom: 1pt solid #e8e8e8;
+            }
+            .print-scripture {
+                border-left: 3pt solid #d4a574;
+                padding: 8pt 12pt;
+                margin: 8pt 0;
+                background: #faf6f1;
+            }
+            .print-scripture .verse {
+                font-style: italic;
+                color: #2c3e50;
+            }
+            .print-scripture .ref {
+                color: #b8956a;
+                font-size: 10pt;
+                margin-top: 4pt;
+            }
+            .print-day {
+                margin-bottom: 14pt;
+                padding: 12pt;
+                border: 1pt solid #e8e8e8;
+                border-radius: 8pt;
+                page-break-inside: avoid;
+            }
+            .print-day-header {
+                display: flex;
+                align-items: center;
+                gap: 10pt;
+                margin-bottom: 8pt;
+            }
+            .print-day-num {
+                width: 24pt;
+                height: 24pt;
+                background: #d4a574;
+                color: white;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-weight: bold;
+                font-size: 10pt;
+            }
+            .print-day-title {
+                font-weight: 600;
+                color: #1a1a1a;
+            }
+            .print-passage {
+                color: #b8956a;
+                font-size: 10pt;
+                margin-bottom: 6pt;
+            }
+            .print-question {
+                font-style: italic;
+                color: #4a6074;
+                background: #f5f5f5;
+                padding: 8pt;
+                border-radius: 4pt;
+            }
+            .print-memory {
+                background: #faf6f1;
+                border: 1pt solid #d4a574;
+                padding: 12pt;
+                text-align: center;
+                margin: 16pt 0;
+            }
+            .print-truth {
+                background: linear-gradient(135deg, #d4a574, #b8956a);
+                color: white;
+                padding: 14pt;
+                text-align: center;
+                border-radius: 8pt;
+            }
+            .print-resources {
+                columns: 2;
+                column-gap: 20pt;
+            }
+            .print-resources a {
+                color: #b8956a;
+                text-decoration: none;
+            }
+        }
+        
+        #app { padding: 20px; min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+        #printArea { display: none; }
+        .container { max-width: 480px; width: 100%; margin: 0 auto; }
+    </style>
+</head>
+<body>
+    <div id="app"></div>
+    <div id="printArea"></div>
+    <div id="toast" class="toast"></div>
+
+<script>
+// ========== CHARACTER DATA ==========
+const CHARACTERS = {
+    moses: {
+        name: "Moses",
+        title: "The Reluctant Leader",
+        icon: "🔥",
+        gradient: "linear-gradient(135deg, #b45309 0%, #c2410c 100%)",
+        description: "You're in a season of being called to something bigger than yourself, even though you feel inadequate. God is preparing you for leadership through obscurity and intimacy with Him.",
+        season: "Calling mixed with insecurity; leadership formed in obscurity.",
+        legacy: "Intimacy with God sustains leadership.",
+        christConnection: "Foreshadow of Christ as deliverer and mediator.",
+        whyMatch: [
+            "You feel unqualified for what God is asking of you",
+            "You've been through wilderness seasons of preparation",
+            "You make excuses about your limitations",
+            "You have a deep desire to see others set free",
+            "You intercede for people even when they frustrate you"
+        ],
+        scriptures: [
+            { ref: "Exodus 3:11", text: "Moses said to God, 'Who am I that I should go to Pharaoh?'" },
+            { ref: "Exodus 4:11-12", text: "The LORD said, 'Who gave humans their mouths? Now go; I will help you speak.'" },
+            { ref: "Numbers 12:3", text: "Moses was a very humble man, more humble than anyone else on the face of the earth." },
+            { ref: "Hebrews 3:5", text: "Moses was faithful as a servant in all God's house." }
+        ],
+        study: {
+            title: "7-Day Formation Journey",
+            days: [
+                { day: 1, title: "The Hidden Years", passage: "Exodus 2:1-15", question: "How is God using your current hidden season to shape you?" },
+                { day: 2, title: "The Burning Bush", passage: "Exodus 3:1-12", question: "Where is God interrupting your routine with His call?" },
+                { day: 3, title: "Excuses vs. Obedience", passage: "Exodus 4:1-17", question: "What excuses are you making to avoid God's call?" },
+                { day: 4, title: "Confronting Pharaoh", passage: "Exodus 5:1-9; 6:1-8", question: "What opposition are you afraid to face?" },
+                { day: 5, title: "The Intercessor", passage: "Exodus 32:1-14", question: "Who is God calling you to intercede for today?" },
+                { day: 6, title: "Face to Face", passage: "Exodus 33:12-23", question: "How are you pursuing intimacy with God?" },
+                { day: 7, title: "Finishing Faithful", passage: "Deuteronomy 34:1-12", question: "What legacy of faithfulness are you building?" }
+            ],
+            memoryVerse: "Exodus 4:12 — 'Now go; I will help you speak and will teach you what to say.'",
+            keyTruth: "God doesn't call the equipped—He equips the called through intimate relationship."
+        }
+    },
+    david: {
+        name: "David",
+        title: "The Worshiper's Heart",
+        icon: "🎵",
+        gradient: "linear-gradient(135deg, #7c3aed 0%, #4f46e5 100%)",
+        description: "You're in a season where intimacy with God matters more than success. Your heart quickly returns to worship despite failures, and repentance comes naturally to you.",
+        season: "Anointing before readiness; repentance after failure.",
+        legacy: "God values repentant hearts.",
+        christConnection: "Messianic lineage—Jesus is the Son of David.",
+        whyMatch: [
+            "Your first response to life is worship",
+            "You've experienced significant failure but refuse to let it define you",
+            "You're emotionally honest with God in prayer",
+            "You value intimacy with God over public recognition",
+            "You believe repentance matters more than perfection"
+        ],
+        scriptures: [
+            { ref: "Psalm 51:10", text: "Create in me a pure heart, O God, and renew a steadfast spirit within me." },
+            { ref: "1 Samuel 13:14", text: "The LORD has sought out a man after his own heart." },
+            { ref: "Acts 13:22", text: "I have found David son of Jesse, a man after my own heart." },
+            { ref: "Psalm 27:4", text: "One thing I ask: to dwell in the house of the LORD all the days of my life." }
+        ],
+        study: {
+            title: "7-Day Formation Journey",
+            days: [
+                { day: 1, title: "Chosen in Obscurity", passage: "1 Samuel 16:1-13", question: "How has God seen value in you when others haven't?" },
+                { day: 2, title: "Facing Your Giant", passage: "1 Samuel 17:32-50", question: "What giant are you facing with faith today?" },
+                { day: 3, title: "Friendship & Loyalty", passage: "1 Samuel 18:1-4; 20:1-17", question: "Who is your Jonathan—your covenant friend?" },
+                { day: 4, title: "When You Fall", passage: "2 Samuel 11:1-17; 12:1-13", question: "Is there hidden sin you need to bring into the light?" },
+                { day: 5, title: "True Repentance", passage: "Psalm 51:1-19", question: "What does genuine repentance look like for you?" },
+                { day: 6, title: "Undignified Worship", passage: "2 Samuel 6:12-22", question: "What holds back your full expression of worship?" },
+                { day: 7, title: "A Heart That Returns", passage: "Psalm 23:1-6", question: "How quickly does your heart return to God?" }
+            ],
+            memoryVerse: "Psalm 51:10 — 'Create in me a pure heart, O God, and renew a steadfast spirit within me.'",
+            keyTruth: "God measures your heart by how quickly you return to Him, not by your perfection."
+        }
+    },
+    abraham: {
+        name: "Abraham",
+        title: "The Faith Walker",
+        icon: "⭐",
+        gradient: "linear-gradient(135deg, #0284c7 0%, #0369a1 100%)",
+        description: "You're in a season of stepping into the unknown, trusting God without seeing the full picture. He's calling you to leave comfort behind and walk by faith.",
+        season: "Learning trust through waiting.",
+        legacy: "Faith initiates covenant.",
+        christConnection: "Faith credited as righteousness—the model for all believers.",
+        whyMatch: [
+            "You're in a major life transition or uncertainty",
+            "God is asking you to leave something comfortable behind",
+            "You hold promises from God that haven't been fulfilled yet",
+            "You struggle between faith and trying to control outcomes",
+            "God's timing seems completely different from yours"
+        ],
+        scriptures: [
+            { ref: "Hebrews 11:8", text: "By faith Abraham obeyed and went, even though he did not know where he was going." },
+            { ref: "Genesis 15:6", text: "Abram believed the LORD, and he credited it to him as righteousness." },
+            { ref: "Romans 4:20-21", text: "He did not waver through unbelief but was strengthened in his faith." },
+            { ref: "Galatians 3:9", text: "Those who rely on faith are blessed along with Abraham." }
+        ],
+        study: {
+            title: "7-Day Formation Journey",
+            days: [
+                { day: 1, title: "The Call to Go", passage: "Genesis 12:1-9", question: "What is God asking you to leave behind?" },
+                { day: 2, title: "Faith Despite Fear", passage: "Genesis 12:10-20; 20:1-18", question: "When has fear compromised your faith journey?" },
+                { day: 3, title: "Waiting on Promise", passage: "Genesis 15:1-6", question: "What promises are you still waiting on?" },
+                { day: 4, title: "Helping God Out", passage: "Genesis 16:1-16", question: "When have you tried to force God's hand?" },
+                { day: 5, title: "New Identity", passage: "Genesis 17:1-8, 15-22", question: "How has God changed your identity through this season?" },
+                { day: 6, title: "The Ultimate Test", passage: "Genesis 22:1-14", question: "What is your 'Isaac'—the thing hardest to surrender?" },
+                { day: 7, title: "Legacy of Faith", passage: "Hebrews 11:8-19", question: "What faith legacy are you building for others?" }
+            ],
+            memoryVerse: "Hebrews 11:8 — 'By faith Abraham obeyed and went, even though he did not know where he was going.'",
+            keyTruth: "Faith is knowing WHO leads, not WHERE you're going."
+        }
+    },
+    esther: {
+        name: "Esther",
+        title: "The Strategic Intercessor",
+        icon: "👑",
+        gradient: "linear-gradient(135deg, #db2777 0%, #be185d 100%)",
+        description: "You're in a season of divine positioning. God has placed you where you are for such a time as this, and He's calling you to use your influence courageously.",
+        season: "Courage at the right time.",
+        legacy: "God positions people for deliverance.",
+        christConnection: "Picture of sacrificial intercession for God's people.",
+        whyMatch: [
+            "You sense God has positioned you somewhere for a purpose",
+            "You wrestle with whether to speak up or stay quiet",
+            "You advocate for others who can't advocate for themselves",
+            "You have influence in places others don't have access",
+            "Courage for you means risking comfort for what's right"
+        ],
+        scriptures: [
+            { ref: "Esther 4:14", text: "Who knows but that you have come to your royal position for such a time as this?" },
+            { ref: "Esther 4:16", text: "I will go to the king... And if I perish, I perish." },
+            { ref: "Esther 7:3", text: "Grant me my life—this is my petition. And spare my people." },
+            { ref: "Proverbs 31:8-9", text: "Speak up for those who cannot speak for themselves." }
+        ],
+        study: {
+            title: "7-Day Formation Journey",
+            days: [
+                { day: 1, title: "Positioned by God", passage: "Esther 2:1-18", question: "How has God sovereignly positioned you?" },
+                { day: 2, title: "Hidden Identity", passage: "Esther 2:19-23; 3:1-6", question: "When is it time to reveal who you really are?" },
+                { day: 3, title: "The Crisis Moment", passage: "Esther 3:7-15; 4:1-8", question: "What crisis is calling for your voice?" },
+                { day: 4, title: "For Such a Time", passage: "Esther 4:9-17", question: "What were you specifically made for?" },
+                { day: 5, title: "Strategic Wisdom", passage: "Esther 5:1-14", question: "How do you approach difficult people with wisdom?" },
+                { day: 6, title: "Speaking Truth", passage: "Esther 7:1-10", question: "What truth must you speak, even if it costs you?" },
+                { day: 7, title: "Lasting Impact", passage: "Esther 8:1-17", question: "How will your courage create lasting impact?" }
+            ],
+            memoryVerse: "Esther 4:14 — 'Who knows but that you have come to your royal position for such a time as this?'",
+            keyTruth: "You are not where you are by accident—God positions for purpose."
+        }
+    },
+    joseph: {
+        name: "Joseph",
+        title: "The Faithful Sufferer",
+        icon: "🌾",
+        gradient: "linear-gradient(135deg, #059669 0%, #0d9488 100%)",
+        description: "You're in a season of private pain and unseen faithfulness. God is building character in hidden places, preparing you for future influence through current suffering.",
+        season: "Faithfulness under injustice.",
+        legacy: "God redeems suffering.",
+        christConnection: "Type of Christ—betrayed by His own, yet exalted to save many.",
+        whyMatch: [
+            "You've experienced betrayal from people close to you",
+            "You do the right thing but face setbacks anyway",
+            "You maintain integrity even when no one is watching",
+            "Your God-given dreams seem impossibly distant",
+            "You're learning that God's timing is not your timing"
+        ],
+        scriptures: [
+            { ref: "Genesis 50:20", text: "You intended to harm me, but God intended it for good." },
+            { ref: "Genesis 39:2-3", text: "The LORD was with Joseph so that he prospered." },
+            { ref: "Genesis 39:21", text: "The LORD was with him; he showed him kindness." },
+            { ref: "Psalm 105:19", text: "Till what he foretold came to pass, the word of the LORD tested him." }
+        ],
+        study: {
+            title: "7-Day Formation Journey",
+            days: [
+                { day: 1, title: "Dreams from God", passage: "Genesis 37:1-11", question: "What dreams has God placed in your heart?" },
+                { day: 2, title: "Betrayed by Family", passage: "Genesis 37:12-36", question: "How do you handle betrayal from those closest to you?" },
+                { day: 3, title: "Integrity in Temptation", passage: "Genesis 39:1-18", question: "Where is your integrity being tested right now?" },
+                { day: 4, title: "Faithful When Forgotten", passage: "Genesis 39:19-23; 40:1-23", question: "Can you serve faithfully even when forgotten?" },
+                { day: 5, title: "God's Perfect Timing", passage: "Genesis 41:1-40", question: "Are you trusting God's timing, even when it's slow?" },
+                { day: 6, title: "Forgiveness & Healing", passage: "Genesis 45:1-15", question: "Who do you need to forgive?" },
+                { day: 7, title: "Meant for Good", passage: "Genesis 50:15-21", question: "Can you see God's redemptive hand in your pain?" }
+            ],
+            memoryVerse: "Genesis 50:20 — 'You intended to harm me, but God intended it for good.'",
+            keyTruth: "Your pit is preparation, not your destination."
+        }
+    },
+    deborah: {
+        name: "Deborah",
+        title: "The Spirit-Led Authority",
+        icon: "⚡",
+        gradient: "linear-gradient(135deg, #eab308 0%, #d97706 100%)",
+        description: "You're in a season of stepping into Spirit-led leadership. God is calling you to lead boldly, not from self-promotion but from obedience to His direction.",
+        season: "Authority rooted in obedience.",
+        legacy: "God empowers obedient leaders.",
+        christConnection: "Model of Spirit-led leadership pointing to Christ's authority.",
+        whyMatch: [
+            "People naturally seek your wisdom and counsel",
+            "Your authority comes from hearing God, not seeking power",
+            "You lead without needing the spotlight",
+            "You speak prophetically into situations",
+            "You lead by going first, not just directing others"
+        ],
+        scriptures: [
+            { ref: "Judges 4:4-5", text: "Deborah, a prophet, was leading Israel at that time." },
+            { ref: "Judges 4:14", text: "'Go! This is the day the LORD has given Sisera into your hands.'" },
+            { ref: "Judges 5:7", text: "Until I, Deborah, arose, arose a mother in Israel." },
+            { ref: "Joel 2:28", text: "Your sons and daughters will prophesy." }
+        ],
+        study: {
+            title: "7-Day Formation Journey",
+            days: [
+                { day: 1, title: "Called to Lead", passage: "Judges 4:1-5", question: "How has God called you to lead in your context?" },
+                { day: 2, title: "Hearing from God", passage: "Judges 4:6-7; 1 Samuel 3:1-10", question: "How do you discern God's voice?" },
+                { day: 3, title: "Empowering Others", passage: "Judges 4:8-10", question: "Who are you empowering to step into their calling?" },
+                { day: 4, title: "Going First", passage: "Judges 4:14-16", question: "Are you willing to go where you call others to go?" },
+                { day: 5, title: "Unexpected Heroes", passage: "Judges 4:17-24", question: "Who are the unexpected heroes God is raising up around you?" },
+                { day: 6, title: "Songs of Victory", passage: "Judges 5:1-12", question: "When did God last give you a victory worth celebrating?" },
+                { day: 7, title: "Lasting Peace", passage: "Judges 5:31", question: "What legacy of peace will your leadership leave?" }
+            ],
+            memoryVerse: "Judges 4:14 — 'Go! This is the day the LORD has given Sisera into your hands.'",
+            keyTruth: "Leadership is discerning God's direction and having the courage to act on it."
+        }
+    },
+    peter: {
+        name: "Peter",
+        title: "The Restored Leader",
+        icon: "🪨",
+        gradient: "linear-gradient(135deg, #64748b 0%, #475569 100%)",
+        description: "You're in a season of restoration after failure. Jesus is personally restoring you, turning your greatest shame into your greatest platform for ministry.",
+        season: "Restoration after failure.",
+        legacy: "Grace forms leaders.",
+        christConnection: "Personally restored by Jesus after denial—picture of Christ's restoring grace.",
+        whyMatch: [
+            "You've had a significant public or private failure",
+            "You feel disqualified from what God called you to",
+            "You're experiencing Jesus meeting you in your shame",
+            "You're more impulsive than strategic",
+            "You're learning that failure isn't final with Jesus"
+        ],
+        scriptures: [
+            { ref: "Luke 22:32", text: "I have prayed for you, that your faith may not fail. When you have turned back, strengthen your brothers." },
+            { ref: "John 21:17", text: "Jesus said, 'Feed my sheep.'" },
+            { ref: "Matthew 16:18", text: "On this rock I will build my church." },
+            { ref: "Acts 2:14", text: "Peter stood up with the Eleven, raised his voice and addressed the crowd." }
+        ],
+        study: {
+            title: "7-Day Formation Journey",
+            days: [
+                { day: 1, title: "The Call to Follow", passage: "Matthew 4:18-20; Luke 5:1-11", question: "How did Jesus first call you to follow Him?" },
+                { day: 2, title: "Walking on Water", passage: "Matthew 14:22-33", question: "When have you stepped out in faith, then faltered?" },
+                { day: 3, title: "The Great Confession", passage: "Matthew 16:13-20", question: "What has God revealed to you about Jesus?" },
+                { day: 4, title: "The Denial", passage: "Luke 22:54-62", question: "When have you denied Christ through your actions?" },
+                { day: 5, title: "Restoration", passage: "John 21:15-19", question: "How is Jesus restoring you right now?" },
+                { day: 6, title: "Filled with Power", passage: "Acts 2:1-14, 37-41", question: "How has the Spirit empowered your weakness?" },
+                { day: 7, title: "Strengthen Others", passage: "1 Peter 5:1-11", question: "How can your failure strengthen others?" }
+            ],
+            memoryVerse: "Luke 22:32 — 'When you have turned back, strengthen your brothers.'",
+            keyTruth: "Your greatest failure, surrendered to Jesus, becomes your greatest ministry."
+        }
+    },
+    paul: {
+        name: "Paul",
+        title: "The Transformed Missionary",
+        icon: "✝️",
+        gradient: "linear-gradient(135deg, #dc2626 0%, #b91c1c 100%)",
+        description: "You're in a season of radical transformation. God has dramatically changed your direction, and now your former passion is being redirected for His mission.",
+        season: "Transformation through surrender.",
+        legacy: "Grace fuels mission.",
+        christConnection: "Encountered the risen Christ—transformed from persecutor to apostle.",
+        whyMatch: [
+            "You've had a dramatic encounter that changed your direction",
+            "Your past seems like it should disqualify you from ministry",
+            "You have intense passion that now needs redirection",
+            "You feel called to reach people others have written off",
+            "Suffering has become a normal part of your calling"
+        ],
+        scriptures: [
+            { ref: "Acts 9:15", text: "This man is my chosen instrument to proclaim my name." },
+            { ref: "Galatians 2:20", text: "I have been crucified with Christ and I no longer live, but Christ lives in me." },
+            { ref: "2 Corinthians 12:9", text: "My grace is sufficient for you, for my power is made perfect in weakness." },
+            { ref: "Philippians 3:8", text: "I consider everything a loss because of the surpassing worth of knowing Christ." }
+        ],
+        study: {
+            title: "7-Day Formation Journey",
+            days: [
+                { day: 1, title: "Before the Encounter", passage: "Acts 7:58-8:3; Philippians 3:4-6", question: "What was your life before Jesus radically changed it?" },
+                { day: 2, title: "The Damascus Road", passage: "Acts 9:1-19", question: "When did Jesus interrupt your path?" },
+                { day: 3, title: "Accepting the Mission", passage: "Acts 9:20-31; Galatians 1:15-24", question: "What mission has God given you?" },
+                { day: 4, title: "Suffering for the Name", passage: "2 Corinthians 11:23-30", question: "How has suffering shaped your calling?" },
+                { day: 5, title: "Power in Weakness", passage: "2 Corinthians 12:1-10", question: "Where is God's power showing in your weakness?" },
+                { day: 6, title: "Finishing the Race", passage: "2 Timothy 4:1-8", question: "How do you want to finish your race?" },
+                { day: 7, title: "Christ Is All", passage: "Philippians 3:7-14", question: "Is knowing Christ worth losing everything else?" }
+            ],
+            memoryVerse: "Galatians 2:20 — 'I have been crucified with Christ and I no longer live, but Christ lives in me.'",
+            keyTruth: "Your past doesn't disqualify you—it qualifies you to reach people others can't."
+        }
+    },
+    marymagdalene: {
+        name: "Mary Magdalene",
+        title: "The Devoted Witness",
+        icon: "🌅",
+        gradient: "linear-gradient(135deg, #f472b6 0%, #ec4899 100%)",
+        description: "You're in a season of deep devotion born from gratitude. Jesus has delivered you, and your response is unwavering faithfulness—even when others have fled.",
+        season: "Devotion through gratitude.",
+        legacy: "Faithfulness sees resurrection.",
+        christConnection: "First witness of the resurrection—chosen to proclaim that Jesus is alive.",
+        whyMatch: [
+            "You've been delivered from something significant",
+            "Your gratitude for Jesus drives your devotion",
+            "You stay when others leave",
+            "You're not ashamed to express your love for Jesus",
+            "You've encountered the risen Christ personally"
+        ],
+        scriptures: [
+            { ref: "Luke 8:2", text: "Mary called Magdalene, from whom seven demons had gone out." },
+            { ref: "John 19:25", text: "Near the cross of Jesus stood his mother... and Mary Magdalene." },
+            { ref: "John 20:16", text: "Jesus said to her, 'Mary.' She turned and cried out, 'Rabboni!'" },
+            { ref: "John 20:18", text: "Mary Magdalene went to the disciples with the news: 'I have seen the Lord!'" }
+        ],
+        study: {
+            title: "7-Day Formation Journey",
+            days: [
+                { day: 1, title: "Delivered & Devoted", passage: "Luke 8:1-3", question: "What has Jesus delivered you from?" },
+                { day: 2, title: "Following Jesus", passage: "Mark 15:40-41; Luke 8:1-3", question: "How are you following Jesus with your resources?" },
+                { day: 3, title: "At the Cross", passage: "John 19:25-27", question: "Are you willing to stay near Jesus in the painful moments?" },
+                { day: 4, title: "At the Tomb", passage: "Mark 15:47-16:1", question: "How do you honor Jesus even when hope seems gone?" },
+                { day: 5, title: "Seeking Jesus", passage: "John 20:1-10", question: "How desperately are you seeking Jesus?" },
+                { day: 6, title: "He Knows Your Name", passage: "John 20:11-16", question: "When has Jesus called you by name?" },
+                { day: 7, title: "Go and Tell", passage: "John 20:17-18; Mark 16:9-11", question: "Who needs to hear 'I have seen the Lord' from you?" }
+            ],
+            memoryVerse: "John 20:18 — 'Mary Magdalene went to the disciples with the news: \"I have seen the Lord!\"'",
+            keyTruth: "Those who have been forgiven much, love much—and are chosen to witness resurrection."
+        }
+    },
+    timothy: {
+        name: "Timothy",
+        title: "The Growing Disciple",
+        icon: "📖",
+        gradient: "linear-gradient(135deg, #14b8a6 0%, #0891b2 100%)",
+        description: "You're in a season of growth through mentoring. God is developing you under the guidance of mature believers, preparing you for greater responsibility.",
+        season: "Growth through mentoring.",
+        legacy: "God grows willing learners.",
+        christConnection: "Formed through discipleship—the model of being shaped by following.",
+        whyMatch: [
+            "You're young in faith or young in a new calling",
+            "You have a mentor who is pouring into you",
+            "You sometimes struggle with insecurity about your age or experience",
+            "You're eager to learn and grow",
+            "You feel the weight of responsibility you weren't expecting"
+        ],
+        scriptures: [
+            { ref: "1 Timothy 4:12", text: "Don't let anyone look down on you because you are young." },
+            { ref: "2 Timothy 1:5", text: "I am reminded of your sincere faith, which first lived in your grandmother Lois." },
+            { ref: "2 Timothy 2:2", text: "The things you have heard me say... entrust to reliable people." },
+            { ref: "Philippians 2:22", text: "Timothy has proved himself, serving with me in the work of the gospel." }
+        ],
+        study: {
+            title: "7-Day Formation Journey",
+            days: [
+                { day: 1, title: "Godly Heritage", passage: "2 Timothy 1:3-7; Acts 16:1-5", question: "Who planted seeds of faith in your life?" },
+                { day: 2, title: "Called & Chosen", passage: "Acts 16:1-5; 1 Timothy 1:18-19", question: "What has God called you to despite your youth?" },
+                { day: 3, title: "Learning from a Mentor", passage: "Philippians 2:19-24; 2 Timothy 3:10-11", question: "Who is mentoring you, and what are you learning?" },
+                { day: 4, title: "Don't Despise Your Youth", passage: "1 Timothy 4:11-16", question: "How can you set an example right now?" },
+                { day: 5, title: "Guard the Deposit", passage: "2 Timothy 1:13-14; 1 Timothy 6:20-21", question: "What truth has been entrusted to you to guard?" },
+                { day: 6, title: "Endure Hardship", passage: "2 Timothy 2:1-13", question: "What hardship is building your endurance?" },
+                { day: 7, title: "Entrust to Others", passage: "2 Timothy 2:2; 4:1-5", question: "Who are you investing in to continue the legacy?" }
+            ],
+            memoryVerse: "1 Timothy 4:12 — 'Don't let anyone look down on you because you are young, but set an example for the believers.'",
+            keyTruth: "Your willingness to learn is more important than your years of experience."
+        }
+    },
+    ruth: {
+        name: "Ruth",
+        title: "The Faithful Outsider",
+        icon: "🌿",
+        gradient: "linear-gradient(135deg, #84cc16 0%, #65a30d 100%)",
+        description: "You're in a season of faithfulness in ordinary life. Though you may feel like an outsider, your steadfast love and loyalty are weaving you into God's greater story.",
+        season: "Faithfulness in ordinary life.",
+        legacy: "God honors steadfast love.",
+        christConnection: "Ancestor of Jesus—the outsider brought into the covenant line.",
+        whyMatch: [
+            "You sometimes feel like an outsider in faith communities",
+            "You've chosen to follow God even when it cost you everything",
+            "You value loyalty and commitment deeply",
+            "You're doing ordinary work with extraordinary faithfulness",
+            "You've attached yourself to someone whose God you now follow"
+        ],
+        scriptures: [
+            { ref: "Ruth 1:16", text: "Where you go I will go. Your people will be my people and your God my God." },
+            { ref: "Ruth 2:12", text: "May you be richly rewarded by the LORD, under whose wings you have come to take refuge." },
+            { ref: "Ruth 3:11", text: "All the people know that you are a woman of noble character." },
+            { ref: "Matthew 1:5", text: "Boaz the father of Obed, whose mother was Ruth." }
+        ],
+        study: {
+            title: "7-Day Formation Journey",
+            days: [
+                { day: 1, title: "Bitter Beginnings", passage: "Ruth 1:1-5", question: "What bitter circumstances have shaped your journey?" },
+                { day: 2, title: "The Costly Choice", passage: "Ruth 1:6-18", question: "What has following God cost you?" },
+                { day: 3, title: "Starting Over", passage: "Ruth 1:19-22; 2:1-3", question: "How are you stepping into new territory with God?" },
+                { day: 4, title: "Favor in the Field", passage: "Ruth 2:4-16", question: "Where is God showing you unexpected favor?" },
+                { day: 5, title: "Faithful Work", passage: "Ruth 2:17-23", question: "How are you being faithful in ordinary work?" },
+                { day: 6, title: "Bold Faith", passage: "Ruth 3:1-18", question: "What bold step of faith is God asking of you?" },
+                { day: 7, title: "Redeemed & Restored", passage: "Ruth 4:1-17", question: "How is God redeeming your story for His purposes?" }
+            ],
+            memoryVerse: "Ruth 1:16 — 'Where you go I will go, and where you stay I will stay. Your people will be my people and your God my God.'",
+            keyTruth: "Faithfulness in ordinary moments writes you into God's extraordinary story."
+        }
+    },
+    priscilla: {
+        name: "Priscilla",
+        title: "The Quiet Builder",
+        icon: "🏠",
+        gradient: "linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%)",
+        description: "You're in a season of quiet, mature leadership. God is using you to build others up, disciple emerging leaders, and multiply your influence through investment in people.",
+        season: "Quiet mature leadership.",
+        legacy: "Formation multiplies influence.",
+        christConnection: "Builder of the early church—partnering with Christ to establish His body.",
+        whyMatch: [
+            "You prefer to work behind the scenes",
+            "You invest in developing other leaders",
+            "Your home or workspace is a place of ministry",
+            "You partner well with others in mission",
+            "You correct and teach with grace, not public criticism"
+        ],
+        scriptures: [
+            { ref: "Acts 18:26", text: "They invited him to their home and explained to him the way of God more adequately." },
+            { ref: "Romans 16:3-4", text: "Greet Priscilla and Aquila, my co-workers in Christ Jesus, who risked their lives for me." },
+            { ref: "1 Corinthians 16:19", text: "Aquila and Priscilla greet you warmly, together with the church that meets at their house." },
+            { ref: "Acts 18:2-3", text: "Paul went to see them, and because he was a tentmaker as they were, he stayed and worked with them." }
+        ],
+        study: {
+            title: "7-Day Formation Journey",
+            days: [
+                { day: 1, title: "Partnership in Mission", passage: "Acts 18:1-4", question: "Who do you partner with in ministry?" },
+                { day: 2, title: "Workplace as Ministry", passage: "Acts 18:2-3; 1 Thessalonians 4:11-12", question: "How is your work a platform for ministry?" },
+                { day: 3, title: "Discipling Leaders", passage: "Acts 18:24-28", question: "Who are you investing in to become a better teacher?" },
+                { day: 4, title: "Home as Church", passage: "1 Corinthians 16:19; Romans 16:3-5", question: "How is your home a place of ministry?" },
+                { day: 5, title: "Risking for the Gospel", passage: "Romans 16:3-4", question: "What risks have you taken for the gospel?" },
+                { day: 6, title: "Traveling for Mission", passage: "Acts 18:18-21", question: "How is God moving you for His purposes?" },
+                { day: 7, title: "Lasting Legacy", passage: "2 Timothy 4:19", question: "What legacy of quiet leadership are you building?" }
+            ],
+            memoryVerse: "Acts 18:26 — 'They invited him to their home and explained to him the way of God more adequately.'",
+            keyTruth: "The greatest influence often comes through quiet, intentional investment in people."
+        }
+    }
+};
+
+// ========== QUIZ QUESTIONS ==========
+// Each answer maps to specific characters with weighted scores
+const QUESTIONS = [
+    {
+        question: "When facing a major decision, what is your primary inner struggle?",
+        answers: [
+            { text: "I feel unqualified and make excuses about my limitations", chars: { moses: 3, timothy: 2, peter: 1 } },
+            { text: "I'm torn between trusting God's timing and trying to make it happen myself", chars: { abraham: 3, joseph: 2, esther: 1 } },
+            { text: "I want to act, but I'm afraid of the cost or what others will think", chars: { esther: 3, peter: 2, paul: 1 } },
+            { text: "I seek wise counsel and try to discern God's direction through others", chars: { timothy: 3, priscilla: 2, deborah: 1 } }
+        ]
+    },
+    {
+        question: "How do you typically respond when you've failed or fallen short?",
+        answers: [
+            { text: "I'm drawn immediately back to God in honest, emotional repentance", chars: { david: 3, peter: 2 } },
+            { text: "I feel disqualified and wonder if God can still use me", chars: { peter: 3, moses: 2, timothy: 1 } },
+            { text: "I process it privately, trusting God is still working even in this", chars: { joseph: 3, ruth: 2 } },
+            { text: "I remember what Jesus delivered me from and it deepens my devotion", chars: { marymagdalene: 3, paul: 2, david: 1 } }
+        ]
+    },
+    {
+        question: "What best describes your current relationship with waiting on God?",
+        answers: [
+            { text: "I'm holding unfulfilled promises and learning to trust His timing", chars: { abraham: 3, joseph: 2 } },
+            { text: "I'm being prepared in hiddenness for something I don't fully understand yet", chars: { moses: 3, joseph: 2, david: 1 } },
+            { text: "I'm being developed under a mentor, growing through their investment", chars: { timothy: 3, ruth: 2 } },
+            { text: "I sense I'm positioned for something specific, but the timing isn't clear", chars: { esther: 3, deborah: 2 } }
+        ]
+    },
+    {
+        question: "When others look to you for leadership or guidance, how do you feel?",
+        answers: [
+            { text: "Inadequate—who am I to lead anyone?", chars: { moses: 3, timothy: 2 } },
+            { text: "Responsible—I take it seriously because God has positioned me here", chars: { deborah: 3, esther: 2, priscilla: 1 } },
+            { text: "Restored—my past failures actually give me something to offer", chars: { peter: 3, paul: 2, david: 1 } },
+            { text: "Quiet confidence—I'd rather develop others than be in the spotlight", chars: { priscilla: 3, timothy: 2, ruth: 1 } }
+        ]
+    },
+    {
+        question: "What has suffering or hardship produced in your life most significantly?",
+        answers: [
+            { text: "Deeper intimacy with God and a quicker return to worship", chars: { david: 3, marymagdalene: 2 } },
+            { text: "Character and the ability to see God's redemptive purposes", chars: { joseph: 3, ruth: 2 } },
+            { text: "Boldness—I've lost enough that I'm no longer afraid to risk", chars: { paul: 3, esther: 2, peter: 1 } },
+            { text: "Compassion and understanding for others walking through pain", chars: { moses: 2, priscilla: 2, peter: 2, ruth: 1 } }
+        ]
+    },
+    {
+        question: "How do you primarily express your devotion to Jesus?",
+        answers: [
+            { text: "Through worship, prayer, and emotional honesty before God", chars: { david: 3, marymagdalene: 2 } },
+            { text: "Through faithful obedience in everyday, ordinary tasks", chars: { ruth: 3, joseph: 2, timothy: 1 } },
+            { text: "Through serving and investing in others behind the scenes", chars: { priscilla: 3, timothy: 2 } },
+            { text: "Through bold proclamation and risking for the gospel", chars: { paul: 3, peter: 2, deborah: 1 } }
+        ]
+    },
+    {
+        question: "Which statement best describes your sense of calling right now?",
+        answers: [
+            { text: "I feel called but completely inadequate for what God is asking", chars: { moses: 3, timothy: 2, peter: 1 } },
+            { text: "I've been radically redirected—my whole life direction has changed", chars: { paul: 3, ruth: 2, marymagdalene: 1 } },
+            { text: "I sense I'm positioned for influence at a specific moment in time", chars: { esther: 3, deborah: 2 } },
+            { text: "I'm being tested and refined before the calling becomes clear", chars: { joseph: 3, abraham: 2, david: 1 } }
+        ]
+    },
+    {
+        question: "When you encounter someone who needs correction or teaching, how do you approach it?",
+        answers: [
+            { text: "I invite them in privately and explain things more adequately", chars: { priscilla: 3, timothy: 1 } },
+            { text: "I speak prophetically and directly when God gives me a word", chars: { deborah: 3, paul: 2 } },
+            { text: "I share from my own failures and what God taught me through them", chars: { peter: 3, david: 2, paul: 1 } },
+            { text: "I intercede for them first, then speak if God opens the door", chars: { moses: 2, esther: 2, abraham: 1 } }
+        ]
+    },
+    {
+        question: "What is your relationship with community and belonging?",
+        answers: [
+            { text: "I sometimes feel like an outsider, but I've chosen to stay committed", chars: { ruth: 3, marymagdalene: 2 } },
+            { text: "My home and relationships are the center of my ministry", chars: { priscilla: 3, deborah: 1 } },
+            { text: "I've been restored to community after a period of isolation or shame", chars: { peter: 3, david: 2, paul: 1 } },
+            { text: "I'm often alone with God, interceding for the community from a distance", chars: { moses: 3, abraham: 2, esther: 1 } }
+        ]
+    },
+    {
+        question: "What legacy do you most hope to leave?",
+        answers: [
+            { text: "That I knew God intimately and led others into His presence", chars: { moses: 2, david: 3, marymagdalene: 1 } },
+            { text: "That I was faithful in the small things and God used it for His story", chars: { ruth: 3, joseph: 2, timothy: 1 } },
+            { text: "That I developed and multiplied leaders who continue the mission", chars: { priscilla: 3, paul: 2, timothy: 1 } },
+            { text: "That I acted with courage when it mattered and God delivered through me", chars: { esther: 3, deborah: 2, peter: 1 } }
+        ]
+    }
+];
+
+// ========== STATE MANAGEMENT ==========
+let state = {
+    screen: 'start', // start, quiz, result
+    questionIndex: 0,
+    selectedAnswer: null,
+    scores: {},
+    result: null,
+    expandedSection: null
+};
+
+// Load saved state from localStorage
+function loadState() {
+    const saved = localStorage.getItem('discoverYourSeason');
+    if (saved) {
+        try {
+            const parsed = JSON.parse(saved);
+            if (parsed.result) {
+                state = { ...state, ...parsed, screen: 'result' };
+            }
+        } catch (e) {
+            console.log('No valid saved state');
+        }
+    }
+}
+
+function saveState() {
+    localStorage.setItem('discoverYourSeason', JSON.stringify({
+        result: state.result,
+        scores: state.scores,
+        timestamp: Date.now()
+    }));
+}
+
+function clearState() {
+    localStorage.removeItem('discoverYourSeason');
+    state = {
+        screen: 'start',
+        questionIndex: 0,
+        selectedAnswer: null,
+        scores: {},
+        result: null,
+        expandedSection: null
+    };
+}
+
+// ========== SCORING ==========
+function calculateResult() {
+    const sorted = Object.entries(state.scores).sort((a, b) => b[1] - a[1]);
+    return sorted.length > 0 ? sorted[0][0] : 'moses';
+}
+
+// ========== SHARE FUNCTIONS ==========
+function showToast(message) {
+    const toast = document.getElementById('toast');
+    toast.textContent = message;
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 3000);
+}
+
+function shareApp() {
+    const url = window.location.href.split('?')[0];
+    const text = "Discover Your Season - Find which biblical character's journey mirrors your current spiritual season.";
+    
+    if (navigator.share) {
+        navigator.share({ title: 'Discover Your Season', text, url })
+            .catch(() => copyToClipboard(url, 'Quiz link copied!'));
+    } else {
+        copyToClipboard(url, 'Quiz link copied!');
+    }
+}
+
+function shareResult() {
+    if (!state.result) return;
+    const char = CHARACTERS[state.result];
+    const url = window.location.href.split('?')[0];
+    const text = `I'm in a "${char.name}" season: ${char.title}. ${char.description.split('.')[0]}. Take the quiz to discover your season!`;
+    
+    if (navigator.share) {
+        navigator.share({ title: `My Season: ${char.name}`, text, url })
+            .catch(() => copyToClipboard(text + '\n' + url, 'Result copied!'));
+    } else {
+        copyToClipboard(text + '\n' + url, 'Result copied!');
+    }
+}
+
+function copyToClipboard(text, message) {
+    navigator.clipboard.writeText(text).then(() => showToast(message));
+}
+
+// ========== PRINT FUNCTIONS ==========
+function generatePrintHTML() {
+    if (!state.result) return '';
+    const char = CHARACTERS[state.result];
+    
+    return `
+        <div class="print-header">
+            <h1>${char.icon} ${char.name}: ${char.title}</h1>
+            <div class="subtitle">${char.description}</div>
+        </div>
+        
+        <div class="print-section">
+            <h2>Your Season</h2>
+            <p><strong>Formation Season:</strong> ${char.season}</p>
+            <p><strong>Legacy:</strong> ${char.legacy}</p>
+            <p><strong>Connection to Christ:</strong> ${char.christConnection}</p>
+        </div>
+        
+        <div class="print-section">
+            <h2>Why You Match ${char.name}</h2>
+            <ul>
+                ${char.whyMatch.map(w => `<li>${w}</li>`).join('')}
+            </ul>
+        </div>
+        
+        <div class="print-section">
+            <h2>Key Scriptures</h2>
+            ${char.scriptures.map(s => `
+                <div class="print-scripture">
+                    <div class="verse">"${s.text}"</div>
+                    <div class="ref">— ${s.ref}</div>
+                </div>
+            `).join('')}
+        </div>
+        
+        <div class="print-section">
+            <h2>${char.study.title}</h2>
+            ${char.study.days.map(d => `
+                <div class="print-day">
+                    <div class="print-day-header">
+                        <div class="print-day-num">${d.day}</div>
+                        <div class="print-day-title">Day ${d.day}: ${d.title}</div>
+                    </div>
+                    <div class="print-passage">📖 ${d.passage}</div>
+                    <div class="print-question">💭 ${d.question}</div>
+                </div>
+            `).join('')}
+            
+            <div class="print-memory">
+                <div style="font-weight: bold; margin-bottom: 6pt;">📝 Memory Verse</div>
+                <div>${char.study.memoryVerse}</div>
+            </div>
+            
+            <div class="print-truth">
+                <div style="font-weight: bold; margin-bottom: 6pt;">💡 Key Truth</div>
+                <div>${char.study.keyTruth}</div>
+            </div>
+        </div>
+        
+        <div class="print-section">
+            <h2>Free Bible Study Tools</h2>
+            <div class="print-resources">
+                <p>• <a href="https://www.biblegateway.com">BibleGateway.com</a> — Multiple translations</p>
+                <p>• <a href="https://www.blueletterbible.org">BlueLetter Bible.org</a> — Study tools</p>
+                <p>• <a href="https://www.youversion.com">YouVersion.com</a> — Bible app</p>
+                <p>• <a href="https://biblehub.com">BibleHub.com</a> — Commentaries</p>
+            </div>
+        </div>
+    `;
+}
+
+function printStudy() {
+    document.getElementById('printArea').innerHTML = generatePrintHTML();
+    window.print();
+}
+
+function savePDF() {
+    document.getElementById('printArea').innerHTML = generatePrintHTML();
+    showToast('Opening print dialog - select "Save as PDF"');
+    setTimeout(() => window.print(), 500);
+}
+
+// ========== RENDER FUNCTIONS ==========
+function render() {
+    const app = document.getElementById('app');
+    
+    switch(state.screen) {
+        case 'start':
+            renderStart(app);
+            break;
+        case 'quiz':
+            renderQuiz(app);
+            break;
+        case 'result':
+            renderResult(app);
+            break;
+    }
+}
+
+function renderStart(app) {
+    const hasSaved = localStorage.getItem('discoverYourSeason');
+    
+    app.innerHTML = `
+        <div class="container fade" style="text-align: center; padding: 40px 20px;">
+            <div style="font-size: 4rem; margin-bottom: 24px;">✨</div>
+            <h1 class="display" style="font-size: 2.5rem; font-weight: 700; margin-bottom: 16px; background: linear-gradient(135deg, var(--gold-light), var(--gold)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+                Discover Your Season
+            </h1>
+            <p style="color: rgba(250,246,241,0.7); font-size: 1.1rem; margin-bottom: 40px; max-width: 320px; margin-left: auto; margin-right: auto;">
+                Which biblical character's journey mirrors your current spiritual season?
+            </p>
+            
+            <button class="btn-primary glow" onclick="startQuiz()" style="width: 100%; max-width: 300px; font-size: 1.1rem;">
+                Begin the Journey
+            </button>
+            
+            ${hasSaved ? `
+                <button class="btn-secondary" onclick="viewSavedResult()" style="width: 100%; max-width: 300px; margin-top: 16px;">
+                    View My Previous Result
+                </button>
+            ` : ''}
+            
+            <p style="color: rgba(250,246,241,0.4); font-size: 0.85rem; margin-top: 40px;">
+                10 questions • 3 minutes
+            </p>
+        </div>
+    `;
+}
+
+function renderQuiz(app) {
+    const q = QUESTIONS[state.questionIndex];
+    const progress = ((state.questionIndex) / QUESTIONS.length) * 100;
+    
+    app.innerHTML = `
+        <div class="container fade">
+            <div style="margin-bottom: 24px;">
+                <div style="display: flex; justify-content: space-between; color: rgba(250,246,241,0.5); font-size: 0.9rem; margin-bottom: 10px;">
+                    <span>Question ${state.questionIndex + 1} of ${QUESTIONS.length}</span>
+                    <span>${Math.round(progress)}%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: ${progress}%"></div>
+                </div>
+            </div>
+            
+            <div class="card" style="margin-bottom: 24px;">
+                <h2 class="display" style="font-size: 1.4rem; font-weight: 600; margin-bottom: 28px; line-height: 1.4;">
+                    ${q.question}
+                </h2>
+                
+                <div style="display: flex; flex-direction: column; gap: 12px;">
+                    ${q.answers.map((a, i) => `
+                        <button class="option-btn stagger ${state.selectedAnswer === i ? 'selected' : ''}" onclick="selectAnswer(${i})">
+                            <div style="display: flex; align-items: flex-start; gap: 14px;">
+                                <div class="radio-dot">
+                                    <svg width="12" height="12" viewBox="0 0 20 20" fill="var(--bg-dark)">
+                                        <path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                                    </svg>
+                                </div>
+                                <span>${a.text}</span>
+                            </div>
+                        </button>
+                    `).join('')}
+                </div>
+            </div>
+            
+            <button class="btn-primary" onclick="nextQuestion()" ${state.selectedAnswer === null ? 'disabled' : ''} style="width: 100%;">
+                ${state.questionIndex === QUESTIONS.length - 1 ? 'See My Season' : 'Continue'}
+            </button>
+        </div>
+    `;
+}
+
+function renderResult(app) {
+    const char = CHARACTERS[state.result];
+    if (!char) return;
+    
+    const exp = state.expandedSection;
+    
+    app.innerHTML = `
+        <div class="container fade" style="padding-bottom: 40px;">
+            <div class="card glow" style="text-align: center; margin-bottom: 24px; padding: 32px 24px;">
+                <div class="character-icon" style="background: ${char.gradient};">
+                    ${char.icon}
+                </div>
+                <p style="color: var(--gold); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 8px;">Your Season</p>
+                <h1 class="display" style="font-size: 2.2rem; font-weight: 700; margin-bottom: 8px;">${char.name}</h1>
+                <p style="color: var(--gold-light); font-size: 1.1rem; margin-bottom: 20px;">${char.title}</p>
+                <p style="color: rgba(250,246,241,0.8); font-size: 1rem; line-height: 1.6;">${char.description}</p>
+            </div>
+            
+            <!-- Share Grid -->
+            <div class="share-grid no-print">
+                <button class="share-btn" onclick="shareApp()">
+                    <div class="icon">🔗</div>
+                    <div class="label">Share Quiz</div>
+                </button>
+                <button class="share-btn" onclick="shareResult()">
+                    <div class="icon">📤</div>
+                    <div class="label">Share Result</div>
+                </button>
+                <button class="share-btn" onclick="printStudy()">
+                    <div class="icon">🖨️</div>
+                    <div class="label">Print Guide</div>
+                </button>
+                <button class="share-btn" onclick="savePDF()">
+                    <div class="icon">📄</div>
+                    <div class="label">Save PDF</div>
+                </button>
+            </div>
+            
+            <!-- Season Details Accordion -->
+            <div class="accordion no-print">
+                <button class="accordion-header" onclick="toggleSection('season')">
+                    <span>🌱 Your Formation Season</span>
+                    <span>${exp === 'season' ? '−' : '+'}</span>
+                </button>
+                ${exp === 'season' ? `
+                    <div class="accordion-content">
+                        <div style="margin-bottom: 16px;">
+                            <p style="color: var(--gold); font-size: 0.85rem; margin-bottom: 4px;">Season</p>
+                            <p style="color: var(--cream);">${char.season}</p>
+                        </div>
+                        <div style="margin-bottom: 16px;">
+                            <p style="color: var(--gold); font-size: 0.85rem; margin-bottom: 4px;">Legacy</p>
+                            <p style="color: var(--cream);">${char.legacy}</p>
+                        </div>
+                        <div>
+                            <p style="color: var(--gold); font-size: 0.85rem; margin-bottom: 4px;">Connection to Christ</p>
+                            <p style="color: var(--cream);">${char.christConnection}</p>
+                        </div>
+                    </div>
+                ` : ''}
+            </div>
+            
+            <!-- Why You Match Accordion -->
+            <div class="accordion no-print">
+                <button class="accordion-header" onclick="toggleSection('why')">
+                    <span>🎯 Why You Match ${char.name}</span>
+                    <span>${exp === 'why' ? '−' : '+'}</span>
+                </button>
+                ${exp === 'why' ? `
+                    <div class="accordion-content">
+                        <ul style="list-style: none; padding: 0;">
+                            ${char.whyMatch.map(w => `
+                                <li style="color: rgba(250,246,241,0.8); padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.05); display: flex; gap: 10px;">
+                                    <span style="color: var(--gold);">✓</span>
+                                    <span>${w}</span>
+                                </li>
+                            `).join('')}
+                        </ul>
+                    </div>
+                ` : ''}
+            </div>
+            
+            <!-- Scriptures Accordion -->
+            <div class="accordion no-print">
+                <button class="accordion-header" onclick="toggleSection('scriptures')">
+                    <span>📖 Key Scriptures</span>
+                    <span>${exp === 'scriptures' ? '−' : '+'}</span>
+                </button>
+                ${exp === 'scriptures' ? `
+                    <div class="accordion-content">
+                        ${char.scriptures.map(s => `
+                            <div class="scripture-block">
+                                <p style="color: rgba(250,246,241,0.9); font-style: italic;">"${s.text}"</p>
+                                <p style="color: var(--gold); font-size: 0.85rem; margin-top: 8px;">— ${s.ref}</p>
+                            </div>
+                        `).join('')}
+                    </div>
+                ` : ''}
+            </div>
+            
+            <!-- 7-Day Study Accordion -->
+            <div class="accordion no-print">
+                <button class="accordion-header" onclick="toggleSection('study')">
+                    <span>🗺️ ${char.study.title}</span>
+                    <span>${exp === 'study' ? '−' : '+'}</span>
+                </button>
+                ${exp === 'study' ? `
+                    <div class="accordion-content">
+                        ${char.study.days.map(d => `
+                            <div class="day-card">
+                                <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+                                    <div class="day-number" style="background: ${char.gradient}; color: white;">${d.day}</div>
+                                    <div>
+                                        <div style="font-weight: 600; color: var(--cream);">Day ${d.day}: ${d.title}</div>
+                                    </div>
+                                </div>
+                                <p style="color: var(--gold); font-size: 0.85rem; margin-bottom: 8px;">📖 ${d.passage}</p>
+                                <p style="color: rgba(250,246,241,0.7); font-size: 0.9rem; font-style: italic; background: rgba(255,255,255,0.03); padding: 12px; border-radius: 8px;">
+                                    💭 ${d.question}
+                                </p>
+                            </div>
+                        `).join('')}
+                        
+                        <div style="background: rgba(212,165,116,0.1); border: 1px solid var(--gold); border-radius: 12px; padding: 16px; margin-top: 16px; text-align: center;">
+                            <p style="color: var(--gold); font-size: 0.85rem; margin-bottom: 6px;">📝 Memory Verse</p>
+                            <p style="color: var(--cream);">${char.study.memoryVerse}</p>
+                        </div>
+                        
+                        <div style="background: ${char.gradient}; border-radius: 12px; padding: 16px; margin-top: 12px; text-align: center;">
+                            <p style="color: rgba(255,255,255,0.8); font-size: 0.85rem; margin-bottom: 6px;">💡 Key Truth</p>
+                            <p style="color: white; font-weight: 500;">${char.study.keyTruth}</p>
+                        </div>
+                        
+                        <div style="background: rgba(255,255,255,0.03); border-radius: 12px; padding: 16px; margin-top: 16px;">
+                            <p style="color: var(--cream); font-weight: 500; margin-bottom: 12px;">🔗 Free Bible Tools</p>
+                            <p style="color: rgba(250,246,241,0.7); font-size: 0.9rem; line-height: 1.8;">
+                                • <a href="https://www.biblegateway.com" target="_blank" style="color: var(--gold);">BibleGateway.com</a> — Multiple translations<br>
+                                • <a href="https://www.blueletterbible.org" target="_blank" style="color: var(--gold);">BlueLetter Bible.org</a> — Study tools<br>
+                                • <a href="https://www.youversion.com" target="_blank" style="color: var(--gold);">YouVersion.com</a> — Bible app<br>
+                                • <a href="https://biblehub.com" target="_blank" style="color: var(--gold);">BibleHub.com</a> — Commentaries
+                            </p>
+                        </div>
+                    </div>
+                ` : ''}
+            </div>
+            
+            <button class="btn-secondary no-print" onclick="restart()" style="width: 100%; margin-top: 8px;">
+                Take Quiz Again
+            </button>
+        </div>
+    `;
+}
+
+// ========== EVENT HANDLERS ==========
+function startQuiz() {
+    clearState();
+    state.screen = 'quiz';
+    render();
+}
+
+function viewSavedResult() {
+    loadState();
+    state.screen = 'result';
+    render();
+}
+
+function selectAnswer(index) {
+    state.selectedAnswer = index;
+    render();
+}
+
+function nextQuestion() {
+    if (state.selectedAnswer === null) return;
+    
+    // Add scores
+    const answer = QUESTIONS[state.questionIndex].answers[state.selectedAnswer];
+    for (const [char, score] of Object.entries(answer.chars)) {
+        state.scores[char] = (state.scores[char] || 0) + score;
+    }
+    
+    if (state.questionIndex < QUESTIONS.length - 1) {
+        state.questionIndex++;
+        state.selectedAnswer = null;
+        render();
+    } else {
+        state.result = calculateResult();
+        state.screen = 'result';
+        saveState();
+        render();
+    }
+}
+
+function toggleSection(section) {
+    state.expandedSection = state.expandedSection === section ? null : section;
+    render();
+}
+
+function restart() {
+    clearState();
+    state.screen = 'start';
+    render();
+}
+
+// ========== INIT ==========
+loadState();
+render();
+</script>
+</body>
+</html>
